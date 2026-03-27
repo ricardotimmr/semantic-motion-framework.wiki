@@ -104,6 +104,4 @@ Ein browserbasiertes Tool, das das Framework direkt implementiert und interaktiv
  
 ---
  
----
- 
 _Zuletzt aktualisiert: März 2026_
