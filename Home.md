@@ -6,11 +6,11 @@
 <hr>
 <h2>Inhalt</h2>
 <ul>
-<li><a href="https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#projekt%C3%BCbersicht">Projektübersicht</a></li>
-<li><a href="https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#repo-struktur">Repo-Struktur</a></li>
-<li><a href="https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#theorie--grundlagen">Theorie &amp; Grundlagen</a></li>
-<li><a href="https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#framework">Framework</a></li>
-<li><a href="https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#prototyp-semantic-motion-editor">Prototyp: Semantic Motion Editor</a></li>
+<li><a href="">Projektübersicht</a></li>
+<li><a href="">Repo-Struktur</a></li>
+<li><a href="">Theorie &amp; Grundlagen</a></li>
+<li><a href="">Framework</a></li>
+<li><a href="">Prototyp: Semantic Motion Editor</a></li>
 </ul>
 <hr>
 <h2>Projektübersicht</h2>
@@ -57,11 +57,11 @@ Dieses Wiki dokumentiert den gesamten Arbeitsprozess: Theorie, Framework-Entwick
 
 ## Inhalt
 
-- [[Projektübersicht](https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#projekt%C3%BCbersicht)](#projektübersicht)
-- [[Repo-Struktur](https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#repo-struktur)](#repo-struktur)
-- [[Theorie & Grundlagen](https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#theorie--grundlagen)](#theorie--grundlagen)
-- [[Framework](https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#framework)](#framework)
-- [[Prototyp: Semantic Motion Editor](https://claude.ai/chat/e4797397-a135-45fc-9b8b-c2078a1d2249#prototyp-semantic-motion-editor)](#prototyp-semantic-motion-editor)
+- [[Projektübersicht]()](#projektübersicht)
+- [[Repo-Struktur]()](#repo-struktur)
+- [[Theorie & Grundlagen]()](#theorie--grundlagen)
+- [[Framework]()](#framework)
+- [[Prototyp: Semantic Motion Editor]()](#prototyp-semantic-motion-editor)
 
 ---
 
