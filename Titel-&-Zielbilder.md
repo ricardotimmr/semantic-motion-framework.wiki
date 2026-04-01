@@ -9,7 +9,7 @@ Die Titel sind nach inhaltlichem Schwerpunkt gruppiert. Die beiden Favoriten ste
 ### Favoriten
 
 - **Semantic Motion in Web UIs** – Konzeption eines regelbasierten Frameworks für Microinteractions mit prototypischem Editor
-- **Meaningful Motion** – Ein regelbasiertes Framework für semantisches UI-Verhalten und Microinteractions in Web Interfaces mit prototypischem Editor
+- **Meaningful Motion by Design** – Ein regelbasiertes Framework für semantisches UI-Verhalten und Microinteractions in Web Interfaces mit prototypischem Editor
 
 ---
 
