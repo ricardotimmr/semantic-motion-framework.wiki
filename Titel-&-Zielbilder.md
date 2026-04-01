@@ -36,21 +36,21 @@ Die Titel sind nach inhaltlichem Schwerpunkt gruppiert. Die beiden Favoriten ste
 
 ## Zielbilder
 
-Die drei Zielbilder beschreiben mögliche Ausrichtungen der Arbeit – sie unterscheiden sich vor allem darin, wie stark der Fokus auf Theorie, Editor-Implementierung und zusätzlichen Artefakten liegt.
+Die drei Zielbilder beschreiben mögliche Ausrichtungen der Arbeit, sie unterscheiden sich vor allem darin, wie stark der Fokus auf Theorie, Editor-Implementierung und zusätzlichen Artefakten liegt.
 
 ### Zielbild A – Theorie-first, Editor als Demonstration
 
 Der Schwerpunkt der Arbeit liegt auf der Entwicklung eines wissenschaftlich fundierten semantischen Frameworks für UI-Animationen. Auf Basis von Semiotik, Wahrnehmungspsychologie und etablierten Animation Principles entsteht ein Klassifikationsmodell, das Animationen systematisch nach Bedeutungsdimension (Feedback, Hierarchie, State Change, Direction), Nutzungskontext und Interaktionsparadigma beschreibt. Dieses Framework wird in einer Mapping-Datenbank formalisiert, die regelbasiert dokumentiert, welche Animation in welchem semantischen Kontext angemessen ist.
 
-Der Semantic Motion Editor ergänzt die Arbeit als interaktiver Prototyp: Er macht das Framework unmittelbar erfahrbar, indem er Animationsvorschläge auf Basis der Datenbank generiert und per CSS bzw. Framer Motion exportiert. Der Fokus liegt dabei auf der Demonstration der Kernidee – nicht auf produktionsreifer Implementierung.
+Der Semantic Motion Editor ergänzt die Arbeit als interaktiver Prototyp: Er macht das Framework unmittelbar erfahrbar, indem er Animationsvorschläge auf Basis der Datenbank generiert und per CSS bzw. Framer Motion exportiert. Der Fokus liegt dabei auf der Demonstration der Kernidee, nicht auf produktionsreifer Implementierung.
 
 ### Zielbild B – Framework und Editor gleichgewichtig
 
 Die Arbeit entwickelt parallel zwei gleichwertige Artefakte: ein theoretisch fundiertes semantisches Framework und einen darauf aufbauenden, funktionsfähigen Semantic Motion Editor.
 
-Das Framework klassifiziert UI-Animationen systematisch entlang der Dimensionen Bedeutung, Kontext und Interaktionsparadigma und wird in einer strukturierten Mapping-Datenbank formalisiert. Der Editor setzt dieses Framework technisch um – als React-Anwendung mit Framer Motion, die reale UI-Komponenten wie Button, Modal und Toast abdeckt und direkt exportierbaren Code erzeugt.
+Das Framework klassifiziert UI-Animationen systematisch entlang der Dimensionen Bedeutung, Kontext und Interaktionsparadigma und wird in einer strukturierten Mapping-Datenbank formalisiert. Der Editor setzt dieses Framework technisch um, als React-Anwendung mit Framer Motion, die reale UI-Komponenten wie Button, Modal und Toast abdeckt und direkt exportierbaren Code erzeugt.
 
-Den Abschluss bildet eine strukturierte Eigenevaluation: Der Editor wird anhand definierter Designkriterien – Konsistenz, semantische Kohärenz, Praxistauglichkeit – systematisch reflektiert und eingeordnet. Das Ergebnis ist ein vollständiger, in sich geschlossener Proof of Concept.
+Den Abschluss bildet eine strukturierte Eigenevaluation: Der Editor wird anhand definierter Designkriterien, Konsistenz, semantische Kohärenz, Praxistauglichkeit, systematisch reflektiert und eingeordnet. Das Ergebnis ist ein vollständiger, in sich geschlossener Proof of Concept.
 
 ### Zielbild C – Framework, Editor und Designrichtlinien als Dreigestirn
 
@@ -58,4 +58,4 @@ Die Arbeit versteht sich als Grundlage für semantisch kohärentes Motion Design
 
 Das semantische Framework klassifiziert UI-Animationen auf Basis von Semiotik, Wahrnehmungspsychologie und Animation Principles und wird in einer Mapping-Datenbank operationalisiert. Der Semantic Motion Editor implementiert dieses System als interaktiver React-Prototyp mit Framer-Motion-Integration und Code-Export.
 
-Als drittes Artefakt entsteht ein Katalog konkreter Designrichtlinien – eine praxisnahe Aufbereitung des Frameworks, die über die technische Datenbank hinausgeht und direkt als Entscheidungshilfe im Designprozess eingesetzt werden kann. Zusammen bilden die drei Artefakte ein geschlossenes Werkzeugset: von der wissenschaftlichen Theorie über das digitale Tool bis zur anwendbaren Handlungsempfehlung.
+Als drittes Artefakt entsteht ein Katalog konkreter Designrichtlinien, eine praxisnahe Aufbereitung des Frameworks, die über die technische Datenbank hinausgeht und direkt als Entscheidungshilfe im Designprozess eingesetzt werden kann. Zusammen bilden die drei Artefakte ein geschlossenes Werkzeugset: von der wissenschaftlichen Theorie über das digitale Tool bis zur anwendbaren Handlungsempfehlung.
