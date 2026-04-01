@@ -1,5 +1,3 @@
-Exposé
-
 # Semantic Motion in User Interfaces
 
 *Bedeutung Transport durch animierte UI-Zustände - Framework und Editor-Prototyp*
