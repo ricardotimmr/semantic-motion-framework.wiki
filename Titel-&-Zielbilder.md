@@ -1,6 +1,11 @@
 Diese Seite dokumentiert die möglichen Arbeitstitel und Zielbilder der Bachelorarbeit, die im Rahmen der Sprechstunde mit dem betreuenden Professor erarbeitet und diskutiert wurden.
 
 ---
+# Finaler Titel
+
+Semantic Motion in Web UIs - Konzeption und prototypische Umsetzung eines regelbasierten  Frameworks für Microinteractions und UI-Verhalten in Web-Interfaces
+
+---
 
 ## Titel
 
