@@ -13,29 +13,29 @@ Die Titel sind nach inhaltlichem Schwerpunkt gruppiert. Die beiden Favoriten ste
 
 ### Favoriten
 
-- **Semantic Motion in Web UIs** – Konzeption eines regelbasierten Frameworks für Microinteractions mit prototypischem Editor
-- **Meaningful Motion by Design** – Ein regelbasiertes Framework für semantisches UI-Verhalten und Microinteractions in Web Interfaces mit prototypischem Editor
+- **Semantic Motion in Web UIs** - Konzeption eines regelbasierten Frameworks für Microinteractions mit prototypischem Editor
+- **Meaningful Motion by Design** - Ein regelbasiertes Framework für semantisches UI-Verhalten und Microinteractions in Web Interfaces mit prototypischem Editor
 
 ---
 
 ### Eher konzeptuell / theoretisch betont
 
-1. **Bewegungssemantik in User Interfaces** – Ein Framework zur wahrnehmungspsychologischen und semiotischen Klassifikation von UI-Animationen
-2. **Meaningful Motion** – Semiotische Grundlagen bedeutungsbasierter Animationen in digitalen Benutzeroberflächen
-3. **Motion Patterns als Designsprache** – Konzeption eines semantischen Frameworks für UI-Verhalten und Microinteractions
+1. **Bewegungssemantik in User Interfaces** - Ein Framework zur wahrnehmungspsychologischen und semiotischen Klassifikation von UI-Animationen
+2. **Meaningful Motion** - Semiotische Grundlagen bedeutungsbasierter Animationen in digitalen Benutzeroberflächen
+3. **Motion Patterns als Designsprache** - Konzeption eines semantischen Frameworks für UI-Verhalten und Microinteractions
 
 ### Ausgewogen Theorie + Praxis
 
-1. **Semantic Motion in User Interfaces** – Konzeption eines bedeutungsbasierten Animation Frameworks und prototypische Umsetzung
-2. **Meaningful Motion Design** – Entwicklung eines semiotisch fundierten Frameworks und Editors für UX Animation
-3. **Interface Dynamics durch Bedeutung** – Ein Motion-Pattern-Framework und Werkzeug für semantisch kohärentes UI-Verhalten
-4. **Bewegungssemantik im Interaction Design** – Klassifikation von Motion Patterns und werkzeuggestützte Anwendung in modernen Web-UIs
+1. **Semantic Motion in User Interfaces** - Konzeption eines bedeutungsbasierten Animation Frameworks und prototypische Umsetzung
+2. **Meaningful Motion Design** - Entwicklung eines semiotisch fundierten Frameworks und Editors für UX Animation
+3. **Interface Dynamics durch Bedeutung** - Ein Motion-Pattern-Framework und Werkzeug für semantisch kohärentes UI-Verhalten
+4. **Bewegungssemantik im Interaction Design** - Klassifikation von Motion Patterns und werkzeuggestützte Anwendung in modernen Web-UIs
 
 ### Eher praxisorientiert / tool-fokussiert
 
-1. **Meaningful Motion by Design** – Entwurf und Implementierung eines regelbasierten Editors für bedeutungsbasierte UI Animation
-2. **Motion Patterns operationalisiert** – Design und Entwicklung einer Mapping-Datenbank und eines Editors für semantische UX Animation
-3. **UI Motion als Bedeutungsträger** – Konzeption und Implementierung eines Frameworks und Editors für semantische Interface Dynamics
+1. **Meaningful Motion by Design** - Entwurf und Implementierung eines regelbasierten Editors für bedeutungsbasierte UI Animation
+2. **Motion Patterns operationalisiert** - Design und Entwicklung einer Mapping-Datenbank und eines Editors für semantische UX Animation
+3. **UI Motion als Bedeutungsträger** - Konzeption und Implementierung eines Frameworks und Editors für semantische Interface Dynamics
 
 ---
 
