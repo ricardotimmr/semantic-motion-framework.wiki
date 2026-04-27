@@ -171,14 +171,14 @@ Die Matrix bewertet jeden Stakeholder nach vier Dimensionen:
 - **Artefakt-Bezug** zum Framework (F), zum Editor/Prototyp (E) oder zu beiden (F+E)
 - **Handlungsstrategie** im Umgang mit diesem Stakeholder
 
-| Stakeholder | Einfluss | Interesse | Artefakt-Bezug | Handlungsstrategie |
-|---|---|---|---|---|
-| UI/UX-Designer (Profil A) | hoch | hoch | F + E | Primäre Zielgruppe. Alle UI-Entscheidungen an Profil A testen. Begründungstexte auf dieses Vorwissensniveau ausrichten. |
-| Frontend-Entwickler (Profil B) | hoch | hoch | E | Primäre Zielgruppe. Code-Export und technische Qualität der Ausgabe priorisieren. |
-| Design-System-Verantwortliche | mittel | mittel | F | Das Framework so dokumentieren, dass es als konzeptuelle Grundlage für ein Motion-System zitierbar ist. |
-| Lehrende und Studierende (HCI/IxD) | mittel | hoch | F | Wissenschaftliche Argumentation und Quellenarbeit auf diese Gruppe ausrichten. Theoriekapitel muss ohne Toolnutzung verständlich sein. |
-| Prof. Christian Noss (Betreuer) | hoch | hoch | F + E | Regelmassige Abstimmung. Abgrenzung (kein empirischer Anspruch) frühzeitig und klar kommunizieren. |
-| Endnutzer animierter UIs | niedrig | niedrig | -- | Kein direkter Handlungsbedarf. Mittelbare Relevanz als Zielgruppe der Produkte, in denen das Framework angewendet werden könnte. |
+| Stakeholder | Einfluss | Interesse | Handlungsstrategie |
+|---|---|---|---|
+| UI/UX-Designer (Profil A) | hoch | hoch | Primäre Zielgruppe. Alle UI-Entscheidungen an Profil A testen. Begründungstexte auf dieses Vorwissensniveau ausrichten. |
+| Frontend-Entwickler (Profil B) | hoch | hoch | Primäre Zielgruppe. Code-Export und technische Qualität der Ausgabe priorisieren. |
+| Design-System-Verantwortliche | mittel | mittel | Das Framework so dokumentieren, dass es als konzeptuelle Grundlage für ein Motion-System zitierbar ist. |
+| Lehrende und Studierende (HCI/IxD) | mittel | hoch | Wissenschaftliche Argumentation und Quellenarbeit auf diese Gruppe ausrichten. Theoriekapitel muss ohne Toolnutzung verständlich sein. |
+| Prof. Christian Noss (Betreuer) | hoch | hoch | Regelmassige Abstimmung. Abgrenzung (kein empirischer Anspruch) frühzeitig und klar kommunizieren. |
+| Endnutzer animierter UIs | niedrig | niedrig | Kein direkter Handlungsbedarf. Mittelbare Relevanz als Zielgruppe der Produkte, in denen das Framework angewendet werden könnte. |
 
 ---
 
