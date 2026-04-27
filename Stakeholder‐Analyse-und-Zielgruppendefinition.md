@@ -177,7 +177,7 @@ Die Matrix bewertet jeden Stakeholder nach vier Dimensionen:
 | Frontend-Entwickler (Profil B) | hoch | hoch | Primäre Zielgruppe. Code-Export und technische Qualität der Ausgabe priorisieren. |
 | Design-System-Verantwortliche | mittel | mittel | Das Framework so dokumentieren, dass es als konzeptuelle Grundlage für ein Motion-System zitierbar ist. |
 | Lehrende und Studierende (HCI/IxD) | mittel | hoch | Wissenschaftliche Argumentation und Quellenarbeit auf diese Gruppe ausrichten. Theoriekapitel muss ohne Toolnutzung verständlich sein. |
-| Prof. Christian Noss (Betreuer) | hoch | hoch | Regelmassige Abstimmung. Abgrenzung (kein empirischer Anspruch) frühzeitig und klar kommunizieren. |
+| Prof. Christian Noss (Betreuer) | hoch | hoch | Regelmassige Abstimmung/Video-Updates |
 | Endnutzer animierter UIs | niedrig | niedrig | Kein direkter Handlungsbedarf. Mittelbare Relevanz als Zielgruppe der Produkte, in denen das Framework angewendet werden könnte. |
 
 ---
