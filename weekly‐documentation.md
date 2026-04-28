@@ -1,10 +1,10 @@
 # Weekly Documentation
 
-**Zeitraum:** 28. April – 29. Juni 2026
+**Zeitraum:** 27. April – 29. Juni 2026
 
 ---
 
-## Woche 1 — 28. April bis 4. Mai 2026
+## Woche 1 — 27. April bis 4. Mai 2026
 
 ### Schwerpunkt
 Projektstart, Konzeption und Dokumentationsaufbau
@@ -32,7 +32,7 @@ Projektstart, Konzeption und Dokumentationsaufbau
 
 ---
 
-## Woche 2 — 5. bis 11. Mai 2026
+## Woche 2 — 4. bis 11. Mai 2026
 
 ### Schwerpunkt
 Theoretischer Rahmen und Anforderungsvertiefung
@@ -43,7 +43,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 3 — 12. bis 18. Mai 2026
+## Woche 3 — 11. bis 18. Mai 2026
 
 ### Schwerpunkt
 Framework-Konzept und erste Rohfassung Theorie
@@ -54,7 +54,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 4 — 19. bis 25. Mai 2026
+## Woche 4 — 18. bis 25. Mai 2026
 
 ### Schwerpunkt
 Mapping-Datenbank und POC 1
@@ -65,7 +65,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 5 — 26. Mai bis 1. Juni 2026
+## Woche 5 — 25. Mai bis 1. Juni 2026
 
 ### Schwerpunkt
 POC 2 und POC 3
@@ -76,7 +76,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 6 — 2. bis 8. Juni 2026
+## Woche 6 — 1. bis 8. Juni 2026
 
 ### Schwerpunkt
 Editor Kern-UI und POC 4
@@ -87,7 +87,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 7 — 9. bis 15. Juni 2026
+## Woche 7 — 8. bis 15. Juni 2026
 
 ### Schwerpunkt
 Editor Fertigstellung
@@ -98,7 +98,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 8 — 16. bis 22. Juni 2026
+## Woche 8 — 15. bis 22. Juni 2026
 
 ### Schwerpunkt
 Hauptschreiben und Deployment
@@ -109,7 +109,7 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 9 — 23. bis 29. Juni 2026
+## Woche 9 — 22. bis 29. Juni 2026
 
 ### Schwerpunkt
 Review und Abgabe
