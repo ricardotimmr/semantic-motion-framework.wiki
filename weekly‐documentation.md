@@ -34,6 +34,9 @@ Projektstart, Konzeption und Dokumentationsaufbau
 
 ## Woche 2 — 4. bis 11. Mai 2026
 
+-Theoretischen Rahmen ausarbeiten
+-Mapping-Datenbank entwerfen
+
 ### Schwerpunkt
 Theoretischer Rahmen und Anforderungsvertiefung
 
