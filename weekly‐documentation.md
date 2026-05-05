@@ -36,6 +36,7 @@ Projektstart, Konzeption und Dokumentationsaufbau
 
 -Theoretischen Rahmen ausarbeiten
 -Mapping-Datenbank entwerfen
+-pocs finalisieren und schärfen
 
 ### Schwerpunkt
 Theoretischer Rahmen und Anforderungsvertiefung
