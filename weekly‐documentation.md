@@ -1,13 +1,11 @@
 # Weekly Documentation
 
-**Zeitraum:** 27. April – 29. Juni 2026
-
 ---
 
-## Woche 1 — 27. April bis 4. Mai 2026
+## Woche 1 — 19. bis 25. Mai 2026
 
 ### Schwerpunkt
-Projektstart, Konzeption und Dokumentationsaufbau
+Projektstart, thematische Einarbeitung und Dokumentationsaufbau
 
 ### Erledigt
 
@@ -32,15 +30,10 @@ Projektstart, Konzeption und Dokumentationsaufbau
 
 ---
 
-## Woche 2 — 4. bis 11. Mai 2026
-
--Theoretischen Rahmen ausarbeiten
--Mapping-Datenbank entwerfen
--pocs finalisieren und schärfen
--framework konzept: bedeutungsdimensionen definieren
+## Woche 2 — 26. Mai bis 1. Juni 2026
 
 ### Schwerpunkt
-Theoretischer Rahmen und Anforderungsvertiefung
+Theoretischer Rahmen, Framework-Konzept und POC-Planung
 
 ### Erledigt
 
@@ -48,10 +41,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 3 — 11. bis 18. Mai 2026
+## Woche 3 — 2. bis 8. Juni 2026
 
 ### Schwerpunkt
-Framework-Konzept und erste Rohfassung Theorie
+POC 1 und POC 2: Basis-Animationssystem und Mapping-Datenbank
 
 ### Erledigt
 
@@ -59,10 +52,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 4 — 18. bis 25. Mai 2026
+## Woche 4 — 9. bis 15. Juni 2026
 
 ### Schwerpunkt
-Mapping-Datenbank und POC 1
+POC 3 und POC 4: Preview-Komponente und Code-Export
 
 ### Erledigt
 
@@ -70,10 +63,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 5 — 25. Mai bis 1. Juni 2026
+## Woche 5 — 16. bis 22. Juni 2026
 
 ### Schwerpunkt
-POC 2 und POC 3
+POC 5: End-to-End-Integration und Editor Kern-UI
 
 ### Erledigt
 
@@ -81,10 +74,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 6 — 1. bis 8. Juni 2026
+## Woche 6 — 23. bis 29. Juni 2026
 
 ### Schwerpunkt
-Editor Kern-UI und POC 4
+Editor Fertigstellung und Mapping-Datenbank vervollständigen
 
 ### Erledigt
 
@@ -92,10 +85,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 7 — 8. bis 15. Juni 2026
+## Woche 7 — 30. Juni bis 6. Juli 2026
 
 ### Schwerpunkt
-Editor Fertigstellung
+Hauptschreiben: Theoriekapitel und Framework-Kapitel
 
 ### Erledigt
 
@@ -103,10 +96,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 8 — 15. bis 22. Juni 2026
+## Woche 8 — 7. bis 13. Juli 2026
 
 ### Schwerpunkt
-Hauptschreiben und Deployment
+Hauptschreiben: Prototyp-Kapitel, Einleitung, Fazit und Deployment
 
 ### Erledigt
 
@@ -114,10 +107,10 @@ _Wird nachgetragen._
 
 ---
 
-## Woche 9 — 22. bis 29. Juni 2026
+## Woche 9 — 14. bis 20. Juli 2026
 
 ### Schwerpunkt
-Review und Abgabe
+Review, Lektorat und Abgabe
 
 ### Erledigt
 
