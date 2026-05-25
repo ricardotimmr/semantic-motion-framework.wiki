@@ -18,7 +18,7 @@ Projektstart, thematische Einarbeitung und Dokumentationsaufbau
 - Stakeholder-Matrix erstellt
 - Anforderungsanalyse durchgeführt: funktionale und nicht-funktionale Anforderungen abgeleitet (FA-01 bis FA-08, NFA-01 bis NFA-08)
 - Use Cases (UC-01 bis UC-04) und User Flows (UF-01 bis UF-03) dokumentiert
-- Anforderungs-Traceability-Matrix erstellt
+- Anforderungs-Matrix erstellt
 
 **Forschung**
 - Bestehende Quellensammlung gesichtet und evaluiert
