@@ -33,7 +33,10 @@ Projektstart, thematische Einarbeitung und Dokumentationsaufbau
 ## Woche 2 — 26. Mai bis 1. Juni 2026
 
 ### Schwerpunkt
-Theoretischer Rahmen, Framework-Konzept und POC-Planung
+Theoretischer Rahmen
+Framework-Konzept in types.ts, mapping.ts und classifier.ts
+POC-Planung
+anpassung des scopes des projekts vorallem in den anforderungen und use cases
 
 ### Erledigt
 
