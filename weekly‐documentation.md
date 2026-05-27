@@ -37,6 +37,14 @@ Theoretischer Rahmen
 Framework-Konzept in types.ts, mapping.ts und classifier.ts
 POC-Planung
 anpassung des scopes des projekts vorallem in den anforderungen und use cases
+Framework-Dateistruktur bereinigt
+Mapping-Datenbank konsistent umbenannt
+Classifier-Referenzen aktualisiert
+POC-Dokumentation aktualisiert
+Framework-Scope auf sechs Komponenten vereinheitlicht
+Pattern-Begriff durch semantische Mappings ersetzt
+Typ- und Datenmodell-Dokumentation nachgezogen
+Offene Preview-/Export-TODOs dokumentiert
 
 ### Erledigt
 
