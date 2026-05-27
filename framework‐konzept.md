@@ -617,3 +617,132 @@ Die folgende Tabelle gibt einen Überblick aller geplanten Mappings. Die vollst�
 **Accessibility:** Alle Animationen müssen `prefers-reduced-motion` respektieren. Das Framework definiert keine statischen Alternativzustände; diese sind in der Editor-Implementierung zu ergänzen.
 
 **Scope:** Das Framework deckt sechs Komponenten und fünf Bedeutungsdimensionen ab. Es erhebt keinen Anspruch auf Vollständigkeit für alle UI-Komponenten oder alle denkbaren Bedeutungsdimensionen. Mit dem Skeleton Loader sind alle drei Peirce-Zeichentypen (Ikon, Index, Symbol) im Framework vertreten.
+
+# Framework-Review nach erster Implementierung
+
+Nach der ersten Implementierung des Framework-Kerns wurde das Datenmodell systematisch auf Konsistenz, Nachvollziehbarkeit und spätere Nutzbarkeit im Editor geprüft. Ziel war es, frühe Modellierungsunschärfen zu identifizieren und das Framework vor der weiteren Prototyp-Entwicklung konzeptionell zu schärfen.
+
+## Ausgangspunkt
+
+Die erste Version des Framework-Kerns bestand aus drei zentralen Dateien:
+
+- `types.ts` als formales Typmodell
+- `mappings.ts` als Mapping-Datenbank
+- `classifier.ts` als Zugriffsschicht für den Editor
+
+Diese Trennung hat sich grundsätzlich als tragfähig erwiesen, weil sie Typdefinition, konkrete Mapping-Einträge und Abfragelogik klar voneinander trennt. Gleichzeitig wurden nach der ersten Implementierung mehrere Punkte sichtbar, die für eine robuste Weiterentwicklung präzisiert werden mussten.
+
+## Identifizierte Nachschärfungen
+
+### 1. Einheitlicher Framework-Scope
+
+Zunächst waren Anforderungen, Dokumentation und Mapping-Datenbank nicht vollständig synchron. Während einige Dokumente noch von vier Komponenten ausgingen, enthielt das Framework bereits sechs Komponenten.
+
+Der Scope wurde deshalb vereinheitlicht auf:
+
+- Button
+- Toggle
+- Toast
+- Modal
+- Input
+- Skeleton Loader
+
+Damit ist die Komponentenabdeckung in Anforderungen, Framework-Konzept und Mapping-Datenbank konsistent dokumentiert.
+
+### 2. Mapping-Datenbank als Single Source of Truth
+
+In der ersten Version enthielt `types.ts` noch beispielhafte Mapping-Einträge. Diese wurden entfernt, damit die konkrete Mapping-Datenbank eindeutig in `mappings.ts` liegt.
+
+Dadurch ist klarer getrennt:
+
+- `types.ts` definiert nur Struktur und erlaubte Werte.
+- `mappings.ts` enthält die fachlichen Zuordnungen.
+- `classifier.ts` stellt kontrollierte Abfragefunktionen bereit.
+
+### 3. Semantische Eindeutigkeit statt Pattern-Auswahl
+
+Das Framework wurde bewusst nicht als Pattern-Bibliothek mit mehreren gleichwertigen Varianten modelliert. Für eine gegebene Kombination aus Komponente, Bedeutungsdimension und Subkategorie gibt es genau eine theoretisch begründete Zuordnung.
+
+Diese Entscheidung stützt die Grundannahme des Frameworks: Animationsparameter sollen nicht primär als Geschmacksentscheidung verstanden werden, sondern als semantisch begründete Konsequenz aus der jeweiligen UI-Situation.
+
+Der Begriff „Pattern-Auswahl“ wurde deshalb in der Dokumentation durch „semantische Mapping-Auswahl“ ersetzt.
+
+### 4. Präzisierung von Richtung und Render-Parametern
+
+In der ersten Modellversion war `direction` teilweise doppeldeutig. Einerseits beschreibt es eine semantische Achse, andererseits braucht der spätere Renderer konkrete Informationen wie „von unten“, „nach links“ oder „über volle eigene Höhe“.
+
+Deshalb wurde das Modell präzisiert:
+
+- `direction` beschreibt weiterhin die semantische Achse (`x` oder `y`).
+- `translateFrom`, `translateTo` und `translateDistance` beschreiben konkrete Render-Informationen.
+
+Damit bleibt das Framework konzeptionell schlank, liefert aber genug Information für Preview und Code-Export.
+
+### 5. Generalisierung von trackFactor
+
+`trackFactor` war ursprünglich zu stark auf Toggle-Komponenten bezogen. Da der Wert auch für Skeleton-Shimmer sinnvoll ist, wurde die Beschreibung verallgemeinert.
+
+Der Parameter beschreibt nun eine relative Bewegung entlang einer komponentenspezifischen Strecke. Beim Toggle ist das die Track-Breite, beim Skeleton Loader die Shimmer-Strecke.
+
+### 6. Out-of-Scope statt Unsupported
+
+Die Funktion zur Analyse nicht abgedeckter Kombinationen wurde begrifflich geschärft. Nicht vorhandene Kombinationen sind im Framework-Kontext nicht automatisch Fehler, sondern häufig bewusste Scope-Grenzen.
+
+Deshalb wurde die Logik von „unsupported combinations“ zu „out-of-scope combinations“ umformuliert.
+
+Das passt besser zum späteren Editor: Nicht vorhandene Optionen können dort sichtbar, aber ausgegraut dargestellt werden. So wird gezeigt, dass bestimmte Kombinationen theoretisch denkbar sind, aber im Rahmen dieses Prototyps nicht ausgearbeitet wurden.
+
+### 7. Stärkere Quellenstruktur
+
+Die Mapping-Einträge enthielten bereits lesbare Begründungen. Für eine bessere wissenschaftliche Nachvollziehbarkeit wurde zusätzlich ein strukturiertes `references`-Feld eingeführt.
+
+Damit enthält ein Mapping nun zwei Ebenen:
+
+- `source` als lesbare theoretische Begründung
+- `references` als strukturierte Verweise auf theoretische Grundlagen
+
+Das stärkt die Nachvollziehbarkeit der Zuordnungen und erleichtert die spätere Darstellung im Editor.
+
+### 8. Anzeige von Begründungen im Editor
+
+Die Begründungstexte sollen nicht vollständig versteckt werden. Stattdessen ist vorgesehen, im Editor standardmäßig eine kurze Begründung anzuzeigen und die detaillierte theoretische Quelle optional zugänglich zu machen.
+
+Geplantes UI-Verhalten:
+
+- `short` wird direkt sichtbar angezeigt.
+- `source` wird über ein kleines Info- oder Fragezeichen-Icon als Tooltip oder Detailinformation angeboten.
+
+Dadurch bleibt die Oberfläche für Nutzerinnen und Nutzer verständlich, ohne die wissenschaftliche Nachvollziehbarkeit zu verlieren.
+
+## Bewusst offene Punkte
+
+Einige Punkte wurden nicht sofort im Datenmodell gelöst, sondern als technische TODOs für Preview und Code-Export dokumentiert.
+
+### Spring-Easing
+
+`EASING_CURVES.spring` ist im aktuellen Typmodell nur ein Platzhalter. Beim späteren Framer-Motion-Export darf Spring nicht als normale `cubic-bezier`-Kurve behandelt werden.
+
+Stattdessen muss der Export bei Spring-Mappings mit `springConfig` arbeiten.
+
+### Mehrphasige Toast-Error-Animation
+
+`toast-feedback-error` besteht aus zwei Phasen:
+
+1. Einfahrt von unten
+2. horizontaler Shake nach Ankunft
+
+Das aktuelle flache Parametermodell kann diesen Ablauf nur eingeschränkt abbilden. Für den Prototyp ist ein gezielter Sonderfall im Toast-Renderer ausreichend. Ein allgemeines `stages`-Modell wäre erst dann sinnvoll, wenn mehrere mehrphasige Animationen entstehen.
+
+## Ergebnis
+
+Durch die Nachschärfung ist der Framework-Kern konsistenter, besser dokumentiert und klarer auf die spätere Editor-Implementierung vorbereitet.
+
+Besonders wichtig sind dabei:
+
+- klare Trennung von Typmodell, Mapping-Datenbank und Classifier
+- einheitlicher Scope über Code und Dokumentation hinweg
+- semantische Eindeutigkeit statt Variantenlogik
+- bessere Nachvollziehbarkeit durch Quellenstruktur
+- bewusst dokumentierte Grenzen für Preview und Export
+
+Damit ist die erste Implementierung nicht nur technisch funktionsfähig, sondern auch als wissenschaftlich begründetes Modell besser belastbar.
