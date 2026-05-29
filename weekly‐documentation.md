@@ -45,6 +45,7 @@ Framework-Scope auf sechs Komponenten vereinheitlicht
 Pattern-Begriff durch semantische Mappings ersetzt
 Typ- und Datenmodell-Dokumentation nachgezogen
 Offene Preview-/Export-TODOs dokumentiert
+Mapping Datenbank geschärt bezüglich animationen etc. das gleiche mit den types.ts
 
 ### Erledigt
 
