@@ -33,23 +33,30 @@ Projektstart, thematische Einarbeitung und Dokumentationsaufbau
 ## Woche 2 — 26. Mai bis 1. Juni 2026
 
 ### Schwerpunkt
-Theoretischer Rahmen
-Framework-Konzept in types.ts, mapping.ts und classifier.ts
-POC-Planung
-anpassung des scopes des projekts vorallem in den anforderungen und use cases
-Framework-Dateistruktur bereinigt
-Mapping-Datenbank konsistent umbenannt
-Classifier-Referenzen aktualisiert
-POC-Dokumentation aktualisiert
-Framework-Scope auf sechs Komponenten vereinheitlicht
-Pattern-Begriff durch semantische Mappings ersetzt
-Typ- und Datenmodell-Dokumentation nachgezogen
-Offene Preview-/Export-TODOs dokumentiert
-Mapping Datenbank geschärt bezüglich animationen etc. das gleiche mit den types.ts
+Theoretischer Rahmen, Framework-Entwicklung und erste Proof of Concepts
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Framework**
+- Erstes Framework zur semantischen Klassifikation von UI-Animationen entwickelt
+- Datenmodell in `types.ts` erstellt
+- Mapping-Datenbank in `mappings.ts` aufgebaut und strukturiert
+- Classifier zur Zuordnung semantischer Mappings implementiert
+- Framework-Scope auf sechs Komponenten vereinheitlicht
+
+**Proof of Concepts**
+- Erste Proof of Concepts entwickelt und dokumentiert
+- Technische Machbarkeit der Mapping- und Klassifikationslogik überprüft
+- Offene Punkte für Preview- und Export-Funktionalitäten identifiziert
+
+**Konzeption**
+- Projekt-Scope reduziert und präzisiert
+- Anforderungen und Use Cases an den neuen Scope angepasst
+
+**Dokumentation**
+- POC-Dokumentation aktualisiert
+- Framework-Dokumentation nachgezogen
+- Terminologie vereinheitlicht (Pattern → semantische Mappings)
 
 ---
 
