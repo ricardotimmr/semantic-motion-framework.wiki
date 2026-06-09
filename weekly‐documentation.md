@@ -63,11 +63,38 @@ Theoretischer Rahmen, Framework-Entwicklung und erste Proof of Concepts
 ## Woche 3 — 2. bis 8. Juni 2026
 
 ### Schwerpunkt
-POC 1 und POC 2: Basis-Animationssystem und Mapping-Datenbank
+Framework-Stabilisierung und Überführung der POC-Ergebnisse in den Hauptprototyp
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Framework**
+- `motionPhases` für mehrphasige Animationen eingeführt
+- Reduced-Motion-Strategien im Mapping-Modell ergänzt
+- `scaleMode` zur eindeutigeren Scale-Interpretation eingeführt
+- Mapping-Validierung in den Framework-Kern verschoben
+- Rationale-Texte mit den Mapping-Parametern abgeglichen
+- Framework-Dokumentation mit dem aktuellen Datenmodell synchronisiert
+
+**Prototyp**
+- Vier-Seiten-Struktur aufgebaut: Startseite, Editor, Framework-Karte und Über das Projekt
+- Startseite als informelle Projektübersicht umgesetzt
+- Framework-Karte mit allen semantischen Mappings erstellt
+- Über-das-Projekt-Seite mit Forschungsrahmen und Projektlinks ergänzt
+- Navigation und Seitenwechsel animiert
+
+**Editor**
+- POC-Preview- und Exportlogik in den Hauptprototyp übertragen
+- Alle 24 Mapping-Einträge im Editor auswählbar gemacht
+- Animierte Preview, Replay, Rationale und Exportbereich angebunden
+- Framer-Motion- und CSS-Export integriert
+- Reduced Motion in der Preview berücksichtigt
+- Auswahlzustand innerhalb der App-Session gespeichert
+
+**Design und Dokumentation**
+- Visuelles System des Prototyps geschärft
+- Inter als Standardschrift eingebunden
+- Button-Feedback mit Framer Motion ergänzt
+- README, Architekturentscheidungen und Todo-Dokumentation aktualisiert
 
 ---
 
