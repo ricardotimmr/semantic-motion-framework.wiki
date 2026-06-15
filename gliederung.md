@@ -1,149 +1,128 @@
-# Gliederung-v2
+# gliederung-v3
 
----
+Status: Kapitel 2-4 vollständig ausgearbeitet, Kapitel 1, 5, 6 als Stichpunktstruktur angelegt.
 
 ## 1 Einleitung
+*(Stichpunkte, noch nicht ausformuliert)*
 
 ### 1.1 Problemstellung
-Animationen in digitalen Benutzeroberflächen werden in der Praxis überwiegend intuitiv oder nach ästhetischen Gesichtspunkten eingesetzt. Ein theoretisch fundiertes System, das Animationsparameter systematisch auf Bedeutungsdimensionen abbildet, fehlt in der bestehenden Designpraxis weitgehend.
+Ausgangsbeobachtung zur Praxis von UI-Animationen und Abgrenzung zu bestehenden Motion-Systemen als Herleitung der Forschungslücke.
 
-### 1.2 Forschungsfrage
-**FF1:** Wie lässt sich ein framework-basiertes Klassifikationssystem entwickeln, das UI-Animationen anhand semiotischer und wahrnehmungspsychologischer Prinzipien systematisch auf Bedeutungsdimensionen abbildet?
-
-**FF2:** Inwiefern lässt sich ein solches Framework in einem browserbasierten Editor operationalisieren, der Designern und Entwicklern semantisch begründete Animationsentscheidungen ohne Fachkenntnis in Semiotik zugänglich macht?
+### 1.2 Forschungsfragen
+FF1 (theoretisches Klassifikationssystem) und FF2 (Operationalisierung im Editor) sowie deren Zusammenhang.
 
 ### 1.3 Zielsetzung und Beitrag der Arbeit
-Entwicklung des Semantic Motion Frameworks und eines prototypischen Editors als Demonstration des Frameworks.
+Die zwei Artefakte der Arbeit (Framework und Editor-Prototyp) und der wissenschaftliche Beitrag in einem Satz.
 
 ### 1.4 Abgrenzung
-Keine empirische Validierung durch Nutzerstudien. Der Prototyp ist ein Demonstrationsartefakt, kein produktionsreifes Tool.
+Keine empirische Validierung, kulturelle Kontextualisierung und der Scope von sechs Komponenten und fünf Bedeutungsdimensionen.
 
 ### 1.5 Aufbau der Arbeit
+Kurzer Fahrplan durch Kapitel 2-6 mit Hinweis darauf, dass Kapitel 3 und 4 als Einheit aus Theorie und Operationalisierung konzipiert sind.
 
 ---
 
 ## 2 Theoretische Grundlagen
+*(vollständig ausgearbeitet)*
 
 ### 2.1 Semiotik als Grundlage des Frameworks
-
-#### 2.1.1 Peirce'sche Zeichentypen im UI-Kontext
-Saussures dyadisches Modell als kurze Kontrastfolie. Peirces triadisches Zeichenmodell (Repräsentamen, Objekt, Interpretant) als Hauptrahmen. Die Trichotomie Ikon, Index, Symbol mit konkreten Animationsbeispielen: Fade als Ikon (Verschwinden), Shake als Index (Ablehnung), Spinner als Symbol (Konvention für Laden). Einschränkung: Zeichentypen als Spektrum, nicht als strenge Kategorien.
-
-#### 2.1.2 Design als Bedeutungssystem
-Krippendorffs Semantic Turn: Designer gestalten Bedeutungsangebote, nicht Formen. Normans Signifier-Begriff als Verbindung zur Interaktionsgestaltung: Animationen als dynamische Signifier. Übersetzungslogik Peirce → Norman als operative Verbindung zwischen Theorie und Framework.
+Peirces Trichotomie von Ikon, Index und Symbol als Klassifikationsgrundlage, abgegrenzt von Saussures dyadischem Modell, sowie Normans Signifier-Begriff als Übersetzungslogik.
 
 ### 2.2 Wahrnehmungspsychologie
+Treismans Feature Integration Theory als Grundlage präattentiver Verarbeitung und Bartrams Befunde zu Bewegung als Aufmerksamkeitskanal, ergänzt um Direction Bias und Ereignisstruktur nach Zacks und Tversky.
 
-#### 2.2.1 Präattentive Verarbeitung und Aufmerksamkeit
-Treisman & Gelade: Feature Integration Theory. Bewegung als präattentives Merkmal. Bartram, Ware & Calvert: Verschiedene Bewegungsattribute erzeugen unterschiedliche Wirkungen auf Detektion und Ablenkung. Konsequenz: Animationsparameter steuern Aufmerksamkeit vor bewusster Wahrnehmung.
-
-#### 2.2.2 Direction Bias und Ereignisstruktur
-Direction Bias: Horizontale und vertikale Richtungskonventionen als bedeutungstragende Parameter. Kulturelle und physikalische Grundlage. Zacks & Tversky: Ereignissegmentierung erklärt, warum Easing-Phasen (Anfang, Mitte, Ende) semantisch unterschiedlich wahrgenommen werden.
-
-### 2.3 Motion Design Prinzipien
-
-#### 2.3.1 Disney-Prinzipien und die Grenzen ihrer Übertragung
-Thomas & Johnston: Slow In / Slow Out, Anticipation, Follow Through, Timing als wahrnehmungspsychologisch fundierte Prinzipien. Chang & Ungar (1993): historische Übertragung auf UI-Design. Willenskomers Kritik: Disney-Prinzipien sind für kinetische Physik entwickelt, nicht für Bedeutungslogik von Interfaces. Konsequenz für das Framework: selektive Übernahme mit semiotischer Fundierung statt direkter Analogie.
-
-#### 2.3.2 Easing als semantischer Träger
-Ease-Out, Ease-In und Ease-In-Out als bedeutungstragende Parameter. Heer & Robertson: empirische Grundlage dafür, dass Easing-Kurven messbar unterschiedliche Wahrnehmungsqualitäten erzeugen. Verbindung zu Zacks & Tversky: Easing entspricht der natürlichen Ereignisstruktur (Aufbau, Höhepunkt, Abklingen).
+### 2.3 Motion-Design-Prinzipien
+Selektive Übertragung der Disney-Animationsprinzipien auf Interface-Elemente sowie Easing als wahrnehmungspsychologisch fundierter semantischer Parameter.
 
 ### 2.4 Microinteractions und bestehende Motion-Systeme
+Saffers Microinteractions-Modell als Anwendungskontext und Abgrenzung zu Material Design, Carbon und Apple HIG, die das Wie, aber nicht das Warum von Animationen begründen.
 
-#### 2.4.1 Microinteractions als Anwendungskontext
-Saffer: Trigger-Rules-Feedback-Loops. Animationen als Feedback-Mechanismus. Chevalier et al. (2016) und Baecker & Small (1990): Entwicklung der Klassifikation von Animationsrollen über 25 Jahre als Nachweis, dass das Forschungsfeld offen ist.
-
-#### 2.4.2 Bestehende Motion-Systeme als Vergleichsbasis
-Material Design 3, IBM Carbon (produktive vs. expressive Motion), Apple HIG: Sie beschreiben das *Wie* von Animationen, nicht das *Warum*. Das ist die zentrale Lücke, die das Semantic Motion Framework schließt.
+### 2.5 Zusammenfassung: Das theoretische Dreieck
+Das Congruence Principle als verbindendes Prinzip der drei Theoriestränge.
 
 ---
 
 ## 3 Das Semantic Motion Framework
+*(vollständig ausgearbeitet)*
 
 ### 3.1 Konzeptionelle Grundlagen
-Herleitung aus dem theoretischen Rahmen: Semiotik (Bedeutungsbeziehung), Wahrnehmungspsychologie (Wahrnehmungswirkung) und Motion-Prinzipien (Gestaltungsparameter) als drei komplementäre Ebenen. Tversky et al.: Congruence-Prinzip als Designprinzip des Frameworks, Animationsparameter werden semantisch kongruent gewählt, nicht ästhetisch.
+Verbindung der drei Theoriestränge zu einem operationalen Klassifikationssystem auf Basis des Congruence Principle.
 
 ### 3.2 Die fünf Bedeutungsdimensionen
-Feedback (Success, Error, Warning), State Change, Direction (Forward, Backward), Hierarchie und Priorität, Aufmerksamkeit. Für jede Dimension: Kurzdefinition, zugehörige Peirce-Klassifikation, Differenzierung zu benachbarten Dimensionen. Abgrenzung zwischen Direction und State Change als exemplarische Trennschärfe-Diskussion.
+Feedback, State Change, Direction, Hierarchie und Aufmerksamkeit als kommunikative Kategorien mit jeweiliger Peirce-Zuordnung und Datenmodell-Verweis.
 
 ### 3.3 Die Mapping-Datenbank
-Animationsparameter als Kodierungsebene: Easing, Duration, Direction, Amplitude. Herleitung jedes Parameters aus dem theoretischen Rahmen. Datenstruktur: TypeScript-Typen und Schema. Zwei Textebenen je Eintrag: nutzergerichteter Begründungstext (Norman-Sprache) als Standardanzeige und wissenschaftliche Detailbegründung (Peirce-Zeichentyp, Wahrnehmungsgrundlage, Quellen) als optionale Detailansicht. Wissenschaftliche Nachvollziehbarkeit: Keine Zuordnung ohne Quellenverankerung.
+Animationsparameter als Kodierungsebene, Datenstruktur der Mapping-Einträge, wissenschaftliche Nachvollziehbarkeit und der semantische Möglichkeitsraum als Reflexionsebene.
 
 ### 3.4 Die sechs UI-Komponenten
-Auswahlprinzip: Button, Toggle, Toast und Modal decken zentrale Interaktionskategorien ab (Aktion, Zustand, Benachrichtigung, Fokusunterbrechung). Input ergänzt Validierungs- und Fokuszustände während laufender Eingabe. Der Skeleton Loader ergänzt den Symbol-Typ der Peirce-Trichotomie, der in den anderen Komponenten nicht dominant vertreten ist, seine Shimmer-Animation hat keine ikonische oder indexikalische Grundlage, sondern ist reine Konvention. Damit wird die vollständige Trichotomie (Ikon, Index, Symbol) in der praktischen Demonstration des Frameworks abgedeckt. Tabellarische Darstellung: je Komponente relevante Bedeutungsdimensionen und ein exemplarisches Mapping mit Parameterwerten.
+Button, Toggle, Toast, Modal, Input Field und Skeleton Loader als Demonstration der vollständigen Peirce-Trichotomie.
 
 ### 3.5 Scope-Abgrenzung
-Was das Framework explizit nicht leistet: keine empirische Validierung, keine kulturelle Universalität, keine Vollständigkeit der Komponentenabdeckung.
+Fehlende empirische Validierung, kulturelle Kontextualisierung und unvollständige Komponentenabdeckung als bewusste Grenzen des Frameworks.
 
 ---
 
 ## 4 Prototyp: Semantic Motion Editor
+*(vollständig ausgearbeitet)*
 
 ### 4.1 Zielsetzung des Prototyps
-Der Editor als Demonstration des Frameworks, nicht als Produkt. Verhältnis von Framework (Theorie) und Prototyp (Operationalisierung). Zugänglichkeit als Designziel: Die Übersetzungslogik Peirce → Norman → Editor-Sprache macht semantisch begründete Entscheidungen ohne Semiotik-Kenntnisse nutzbar (Bezug zu FF2).
+Der Editor als Demonstrationsartefakt zur Operationalisierung von FF2 und Übersicht über die vier Seiten der Anwendung.
 
-### 4.2 Anforderungen
-Zusammenfassung der funktionalen und nicht-funktionalen Anforderungen. Verweis auf Anhang B.
+### 4.2 Architektur und Framework-Anbindung
+React/TypeScript/Framer-Motion-Stack, Drei-Schichten-Architektur, Classifier-Trennung von Theorie und implementiertem Scope sowie zentrale Validierung.
 
-### 4.3 Technische Architektur
-React, TypeScript, Framer Motion als Tech-Stack mit Begründung. Komponentenarchitektur: Auswahl, Preview, Begründung, Export. Integration der Mapping-Datenbank als operative Umsetzung des Frameworks.
+### 4.3 Der Editor als Operationalisierung
+Datengetriebene Auswahl, Vorschau mit generischem Motion-Adapter und Reduced-Motion-Unterstützung, Codeexport für Framer Motion und CSS sowie semantischer Möglichkeitsraum und Framework-Karte.
 
-### 4.4 Implementierung der Kernfunktionen
-Komponentenauswahl und semantische Mapping-Auswahl (FA-01, FA-02). Echtzeit-Animationsvorschau (FA-03). Semantische Begründung im Editor: Wie die Norman-Sprache als Übersetzungsschicht funktioniert (FA-04). Code-Export als Framer Motion oder CSS (FA-05, FA-06).
-
-### 4.5 Deployment
-Live-Demo URL. Technische Voraussetzungen.
+### 4.4 Deployment
+Live-Demo auf Vercel und Voraussetzungen für Nutzung und lokale Entwicklung.
 
 ---
 
 ## 5 Diskussion
+*(Stichpunkte, noch nicht ausformuliert)*
 
 ### 5.1 Beitrag des Frameworks
-Was das Semantic Motion Framework gegenüber bestehenden Systemen (Material Design, Carbon, Apple HIG) leistet. Worin der wissenschaftliche Beitrag besteht: theoretische Herleitung des *Warum* hinter Animationsentscheidungen.
+Abgrenzung zu bestehenden Motion-Systemen, Kernbeitrag der Peirce-Trichotomie als Klassifikationsachse und der semantische Möglichkeitsraum als Antwort auf das Prof-Feedback.
 
 ### 5.2 Einschränkungen
 
 #### 5.2.1 Fehlende empirische Validierung
-Warum keine Nutzerstudie durchgeführt wurde. Was das für die Aussagekraft bedeutet. Congruence-Prinzip (Tversky et al.) als theoretischer Anker für den Gültigkeitsanspruch ohne Empirie.
+Congruence Principle als theoretischer Anker ohne empirische Bestätigung und Abgrenzung von theoretisch begründet zu empirisch bestätigt.
 
 #### 5.2.2 Kulturelle Kodierung
-Animationsbedeutungen sind nicht universell. Eco: kulturelle Konventionalität von Bedeutung. Direction Bias als kulturspezifisches Beispiel.
+Direction Bias als kulturspezifisches Beispiel und Einschränkung des Frameworks auf den westeuropäischen/nordamerikanischen Kontext.
 
-#### 5.2.3 Accessibility
-WCAG 2.1 SC 2.3.3 und `prefers-reduced-motion` als offene Anforderung an das Framework.
+#### 5.2.3 Accessibility und Reduced Motion
+Aktueller Stand der implementierten Reduced-Motion-Strategien und offene Fragen zu Abdeckung und Validierung.
 
 #### 5.2.4 Scope-Begrenzung des Prototyps
-Sechs Komponenten, fünf Bedeutungsdimensionen. Was bewusst ausgelassen wurde und warum.
+Sechs Komponenten und fünf Dimensionen als bewusste Grenze sowie die Mapping-Datenbank als erweiterbare Struktur.
 
 ### 5.3 Ausblick
+Vollständige Ausblick-Sektion der Arbeit mit den folgenden drei Unterpunkten.
 
 #### 5.3.1 Empirische Validierung
-Welche Nutzerstudie sinnvoll wäre. Methoden und Fragestellungen.
+Mögliche Studiendesigns zur Überprüfung der Mapping-Zuordnungen.
 
 #### 5.3.2 Erweiterung des Frameworks
-Weitere Komponenten und Bedeutungsdimensionen. Erweiterbarkeit der Mapping-Datenbank.
+Weitere Komponenten und die Vervollständigung des semantischen Möglichkeitsraums über alle Mapping-Einträge.
 
 #### 5.3.3 Integration in Design-Systeme
-Wie das Framework als Grundlage für Motion-Token in einem bestehenden Design-System dienen könnte.
+Das Framework als zusätzliche Begründungsebene für bestehende Motion-Token.
 
 ---
 
-## 6 Fazit
-Zusammenfassung der Ergebnisse. Beantwortung beider Forschungsfragen. Einordnung des Beitrags in den Forschungskontext.
+## 6 Fazit und Ausblick
+*(Stichpunkte, noch nicht ausformuliert)*
+
+### 6.1 Ausblick
+Entscheidung in der Kürzungsrunde offen: entweder streichen (da redundant zu 5.3) oder als sehr kurze Zusammenfassung der wichtigsten Punkte aus 5.3 ohne neue Inhalte.
+
+### 6.2 Selbstreflexion und Abschluss
+Rückschau auf die Beantwortung von FF1 und FF2, Reflexion des Entwicklungsprozesses entlang der Architekturentscheidungen und Abschlussbezug zu Krippendorffs Semantic Turn.
 
 ---
 
-## Literaturverzeichnis
-
----
-
-## Anhang
-
-### A Vollständige Mapping-Tabelle
-Alle Einträge der Mapping-Datenbank mit Quellenangaben und Peirce-Klassifikation.
-
-### B Anforderungsanalyse
-Verweis auf /docs/anforderungen.md.
-
-### C Stakeholder-Analyse
-Verweis auf /docs/stakeholder-analyse.md.
+## Verzeichnisse
+Abbildungsverzeichnis, Tabellenverzeichnis, Literaturverzeichnis.
