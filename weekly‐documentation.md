@@ -98,14 +98,45 @@ Framework-Stabilisierung und Überführung der POC-Ergebnisse in den Hauptprotot
 
 ---
 
+# Weekly Documentation
+
+---
+
 ## Woche 4 — 9. bis 15. Juni 2026
 
 ### Schwerpunkt
-POC 3 und POC 4: Preview-Komponente und Code-Export
+
+Prototyp-Stabilisierung, Integration des Professorenfeedbacks und Erweiterung des Frameworks
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Prototyp**
+
+* Editor für kleinere Viewports optimiert
+* Mobile Auswahl als Accordion-Lösung umgesetzt
+* Page-Transitions und Scrollverhalten verbessert
+* Direkte Editor-Links für einzelne Mappings integriert
+
+**Framework**
+
+* Professorenfeedback analysiert und konzeptionell ausgearbeitet
+* Semantischen Möglichkeitsraum als Erweiterung des Frameworks entwickelt
+* Datenmodell um semantische Kontextinformationen erweitert
+* Alle Mappings um zusätzliche Lesarten, Abgrenzungen und Visual Cues ergänzt
+
+**Editor**
+
+* Framework-Karte direkt mit dem Editor verknüpft
+* Deaktivierte Kombinationen mit Erklärungen versehen
+* Source-Tooltips vereinheitlicht und für Touch-Geräte optimiert
+* Mapping-Review-Punkte eingearbeitet
+
+**Qualität & Dokumentation**
+
+* Tests für Validierung, Export und Routing erweitert
+* Build und Deployment vorbereitet
+* README und Projektdokumentation aktualisiert
+* Technische Prototyp-Zusammenfassung erstellt
 
 ---
 
