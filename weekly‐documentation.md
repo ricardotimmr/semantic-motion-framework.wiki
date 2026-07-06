@@ -143,22 +143,41 @@ Prototyp-Stabilisierung, Integration des Professorenfeedbacks und Erweiterung de
 ## Woche 5 — 16. bis 22. Juni 2026
 
 ### Schwerpunkt
-POC 5: End-to-End-Integration und Editor Kern-UI
+Pause und keine nennenswerte Projektarbeit.
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Projektverlauf**
+- Kein Weekly-Update-Video für Woche 5 aufgenommen
+- Keine nennenswerten Änderungen am Framework oder Editor vorgenommen
+- Kein relevanter Git-Commit im Zeitraum 16. bis 22. Juni vorhanden
+
+**Einordnung**
+- Die End-to-End-Integration des Editors war zu diesem Zeitpunkt im Wesentlichen bereits vorher erfolgt
+- Der Prototyp-Stand aus Woche 4 blieb der aktuelle Arbeitsstand
 
 ---
 
 ## Woche 6 — 23. bis 29. Juni 2026
 
 ### Schwerpunkt
-Editor Fertigstellung und Mapping-Datenbank vervollständigen
+Übergang von der Prototyp-Umsetzung zur finalen wissenschaftlichen Ausarbeitung
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Projektstand**
+- Prototyp als weitgehend finalen Stand eingeordnet
+- Keine größeren Framework-, Editor- oder Architekturänderungen mehr geplant
+- Editor, Framework-Karte, Preview, Export und semantischer Möglichkeitsraum als funktional abgeschlossen betrachtet
+
+**Ausarbeitung**
+- Fokus auf die schriftliche Bachelorarbeit verschoben
+- Professorenfeedback zur Gliederung als Grundlage für die weitere Ausarbeitung eingeordnet
+- Offene Arbeitsschritte für die finale Phase benannt: Kapitel ausarbeiten, Prototyp-Dokumentation einarbeiten, offene Abschnitte schliessen
+
+**Kommunikation**
+- Woche 5 transparent als ausgefallene Woche eingeordnet
+- Woche 6 als Doppel-Update für Pause und Neustart in die Schlussphase vorbereitet
 
 ---
 
@@ -169,7 +188,18 @@ Hauptschreiben: Theoriekapitel und Framework-Kapitel
 
 ### Erledigt
 
-_Wird nachgetragen._
+**Wissenschaftliche Ausarbeitung**
+- Schriftliche Ausarbeitung inhaltlich auf einen fast finalen Stand gebracht
+- Theoriekapitel und Framework-Kapitel weiter ausgearbeitet und geschärft
+- Argumentationslinie zwischen Theorie, Framework und Prototyp geglättet
+
+**Framework-Texte**
+- `rationale.short`-Texte sprachlich vereinheitlicht
+- `rationale.source`-Texte geglättet und wissenschaftlich anschlussfähiger formuliert
+- Begründungsebene der Mappings stärker auf Konsistenz und Lesbarkeit geprüft
+
+**Einordnung**
+- Fokus lag nicht auf neuen Features, sondern auf Ausarbeitung, sprachlicher Schärfung und Konsistenz zwischen Text und Framework
 
 ---
 
